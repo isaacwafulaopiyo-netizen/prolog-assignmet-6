@@ -1,0 +1,1 @@
+# prolog-assignmet-6
